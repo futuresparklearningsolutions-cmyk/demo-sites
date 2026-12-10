@@ -50,3 +50,10 @@ Tracks palette + font pairing + hero layout per site so no two sites in a batch 
 15 sites, palettes PALS[0-14] + font pairs FONTS[0-14] from builder/engine4.py (all new, unused in batches 1-2):
 mn-academy (H1/O1), omegans (H2/O2), success-station (H3/O3), cp-academy (H4/O1), plancess-academy (H1/O2), shree-sai-dental (H2/O3), ashok-dental (H3/O1), priya-dental (H4/O2), sanjeevani-skin (H1/O3), dr-mj-azad (H2/O1), shagun-banquet (H3/O2), hotel-sagar-banquet (H4/O3), pushpak-banquet (H1/O1), sr-events (H2/O2), colourful-canopy (H3/O3).
 Art sets: coach/clinic/wed arts index = i%3 per category. Hours-unlisted sites render a "Shared on call or WhatsApp" timings row (hrow 'na').
+
+## 2026-12-10 (batch 4)
+15 sites built from builder/engine.py (clean CSS, per-site palette + Fontshare pair + hero layout cycle split/rev/center, category art sets coach/clinic/wedding, art index = i%3).
+ak-career-academy P1/F1/split - aryabhatta-classes P2/F2/rev - aacharyas-gurukul P3/F3/center - switch-2-science P4/F4/split - ph-academy P5/F5/rev
+dr-singhs-dental P6/F6/center - aanaisha-dental P7/F7/split - smile-dental P8/F8/rev - dental-and-co P9/F9/center - the-dental-greens P10/F10/split
+swagatam-banquet P11/F11/rev - the-heritage-banquet P12/F12/center - yagya-caterer P13/F13/split - kat-events P14/F14/rev - gsr-dream-events P15/F15/center
+Hours: only the Maps "today" line is shown; day-wise hours render as "Shared on call or WhatsApp" (same rule as batch 3). No invented services, prices or capacity.
