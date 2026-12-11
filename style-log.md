@@ -57,3 +57,10 @@ ak-career-academy P1/F1/split - aryabhatta-classes P2/F2/rev - aacharyas-gurukul
 dr-singhs-dental P6/F6/center - aanaisha-dental P7/F7/split - smile-dental P8/F8/rev - dental-and-co P9/F9/center - the-dental-greens P10/F10/split
 swagatam-banquet P11/F11/rev - the-heritage-banquet P12/F12/center - yagya-caterer P13/F13/split - kat-events P14/F14/rev - gsr-dream-events P15/F15/center
 Hours: only the Maps "today" line is shown; day-wise hours render as "Shared on call or WhatsApp" (same rule as batch 3). No invented services, prices or capacity.
+
+
+## Batch 5 - 2026-12-11
+- Palette set: 15 fresh light palettes (amber/teal, cyan/amber, olive/plum, rose/teal, slate/amber, gold/blue, teal/red, indigo/cyan, terracotta/olive, green/amber, orange/indigo, blue/rose, ochre/teal, violet/amber, teal/green).
+- Font pairs: Melodrama+Satoshi, Author+General Sans, Tanker+Switzer, Alpino+Satoshi, Rowton+General Sans, Pally+Switzer, Telma+Satoshi, Panchang+General Sans, then repeats with the other body font.
+- Layouts: hero order centre / split / reversed, rotated per index (batch 4 order was split/rev/centre).
+- Kept: sticky mobile Call+WhatsApp bar, plain-text stat numbers (no JS counters), gradient only on the last words of h1, hours prefix stripped.
