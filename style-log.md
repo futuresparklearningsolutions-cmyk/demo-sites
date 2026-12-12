@@ -64,3 +64,10 @@ Hours: only the Maps "today" line is shown; day-wise hours render as "Shared on 
 - Font pairs: Melodrama+Satoshi, Author+General Sans, Tanker+Switzer, Alpino+Satoshi, Rowton+General Sans, Pally+Switzer, Telma+Satoshi, Panchang+General Sans, then repeats with the other body font.
 - Layouts: hero order centre / split / reversed, rotated per index (batch 4 order was split/rev/centre).
 - Kept: sticky mobile Call+WhatsApp bar, plain-text stat numbers (no JS counters), gradient only on the last words of h1, hours prefix stripped.
+
+
+## Batch 6 - 2026-12-12
+- 15 fresh light palettes (bronze/teal, navy/rust, olive/plum, crimson/teal, slate/bronze, gold/navy, teal/red, indigo/teal, rust/olive, green/gold, orange/indigo, blue/crimson, ochre/teal, violet/gold, teal/blue).
+- Font pairs: Bespoke Serif, Boska, Sentient, Erode, Gambetta, Zodiak, Ranade, Chillax, Synonym, Supreme, Cabinet Grotesk, Clash Display with Satoshi / General Sans / Switzer.
+- Layout order split / centre / reversed.
+- Engine change: empty hours now render as "Timings are shared on call" instead of a broken sentence.
