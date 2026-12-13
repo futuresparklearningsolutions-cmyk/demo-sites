@@ -71,3 +71,9 @@ Hours: only the Maps "today" line is shown; day-wise hours render as "Shared on 
 - Font pairs: Bespoke Serif, Boska, Sentient, Erode, Gambetta, Zodiak, Ranade, Chillax, Synonym, Supreme, Cabinet Grotesk, Clash Display with Satoshi / General Sans / Switzer.
 - Layout order split / centre / reversed.
 - Engine change: empty hours now render as "Timings are shared on call" instead of a broken sentence.
+
+
+## Batch 7 - 2026-12-13
+- 15 fresh light palettes (gold/teal, navy/rust, olive/plum, crimson/teal, slate/bronze, ochre/navy, teal/red, indigo/teal, rust/olive, green/gold, orange/indigo, blue/crimson, ochre/teal, violet/gold, blue/green).
+- Fonts: Alpino, Rowton, Pally, Telma, Panchang, Melodrama, Author, Tanker, Clash Display, Cabinet Grotesk, Chillax, Supreme, Synonym, Ranade, Zodiak with Satoshi / General Sans / Switzer.
+- Layout order centre / reversed / split.
