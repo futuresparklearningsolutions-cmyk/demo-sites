@@ -77,3 +77,9 @@ Hours: only the Maps "today" line is shown; day-wise hours render as "Shared on 
 - 15 fresh light palettes (gold/teal, navy/rust, olive/plum, crimson/teal, slate/bronze, ochre/navy, teal/red, indigo/teal, rust/olive, green/gold, orange/indigo, blue/crimson, ochre/teal, violet/gold, blue/green).
 - Fonts: Alpino, Rowton, Pally, Telma, Panchang, Melodrama, Author, Tanker, Clash Display, Cabinet Grotesk, Chillax, Supreme, Synonym, Ranade, Zodiak with Satoshi / General Sans / Switzer.
 - Layout order centre / reversed / split.
+
+
+## Batch 8 - 2026-12-14
+- 15 fresh palettes (gold/teal, navy/rust, olive/plum, crimson/teal, slate/bronze, ochre/navy, teal/red, indigo/teal, rust/olive, green/gold, orange/indigo, blue/crimson, ochre/teal, violet/gold, blue/green shifted).
+- Fonts: Zodiak, Supreme, Synonym, Ranade, Bespoke Serif, Boska, Sentient, Erode, Gambetta, Chillax, Cabinet Grotesk, Clash Display, Panchang, Pally, Telma.
+- Layout order reversed / split / centre.
