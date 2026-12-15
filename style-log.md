@@ -83,3 +83,8 @@ Hours: only the Maps "today" line is shown; day-wise hours render as "Shared on 
 - 15 fresh palettes (gold/teal, navy/rust, olive/plum, crimson/teal, slate/bronze, ochre/navy, teal/red, indigo/teal, rust/olive, green/gold, orange/indigo, blue/crimson, ochre/teal, violet/gold, blue/green shifted).
 - Fonts: Zodiak, Supreme, Synonym, Ranade, Bespoke Serif, Boska, Sentient, Erode, Gambetta, Chillax, Cabinet Grotesk, Clash Display, Panchang, Pally, Telma.
 - Layout order reversed / split / centre.
+
+
+## Batch 9 - 2026-12-15
+- 15 fresh palettes; fonts Clash Display, Chillax, Synonym, Erode, Boska, Supreme, Gambetta, Cabinet Grotesk, Melodrama, Sentient, Author, Bespoke Serif, Tanker, Zodiak, Ranade.
+- Layout order split / reversed / centre.
