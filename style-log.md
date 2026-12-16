@@ -88,3 +88,8 @@ Hours: only the Maps "today" line is shown; day-wise hours render as "Shared on 
 ## Batch 9 - 2026-12-15
 - 15 fresh palettes; fonts Clash Display, Chillax, Synonym, Erode, Boska, Supreme, Gambetta, Cabinet Grotesk, Melodrama, Sentient, Author, Bespoke Serif, Tanker, Zodiak, Ranade.
 - Layout order split / reversed / centre.
+
+
+## Batch 10 - 2026-12-16
+- 15 fresh palettes; fonts Sentient, Bespoke Serif, Ranade, Tanker, Gambetta, Synonym, Melodrama, Erode, Supreme, Boska, Cabinet Grotesk, Chillax, Author, Zodiak, Clash Display.
+- Layout order centre / split / reversed.
