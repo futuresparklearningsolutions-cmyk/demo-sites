@@ -93,3 +93,6 @@ Hours: only the Maps "today" line is shown; day-wise hours render as "Shared on 
 ## Batch 10 - 2026-12-16
 - 15 fresh palettes; fonts Sentient, Bespoke Serif, Ranade, Tanker, Gambetta, Synonym, Melodrama, Erode, Supreme, Boska, Cabinet Grotesk, Chillax, Author, Zodiak, Clash Display.
 - Layout order centre / split / reversed.
+
+## 2026-12-17 (batch 11, 15 sites)
+Palettes rotated by 4, fonts by 6, layouts rev/center/split. Areas: Chutia/Lower Chutia, Morabadi, Piska More, Hinoo, Pandra, Itki Road, Upper Bazar, Tharpakhna, Kantatoli, Kathalkocha, Kumhar Toli. All hours unknown on Maps at capture time -> "Timings shared on call".
