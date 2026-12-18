@@ -96,3 +96,6 @@ Hours: only the Maps "today" line is shown; day-wise hours render as "Shared on 
 
 ## 2026-12-17 (batch 11, 15 sites)
 Palettes rotated by 4, fonts by 6, layouts rev/center/split. Areas: Chutia/Lower Chutia, Morabadi, Piska More, Hinoo, Pandra, Itki Road, Upper Bazar, Tharpakhna, Kantatoli, Kathalkocha, Kumhar Toli. All hours unknown on Maps at capture time -> "Timings shared on call".
+
+## 2026-12-18 (batch 12, 15 sites)
+Palettes rotated by 7, fonts by 9, layouts split/rev/center. Areas: Sukhdeo Nagar, Vikash Nagar, Morabadi, Kokar, Gandhi Nagar, Tongritoli, Kumhartoli, Shanti Nagar, Hindpiri, Harmu. Delux Tent House hero re-laid out (badge overlapped the headline in split layout) - swapped layout order. Hours unknown -> "Timings shared on call".
