@@ -105,3 +105,6 @@ Palettes rotated by 10, fonts by 12, layouts center/split/rev. Areas: Dhurwa/HEC
 
 ## 2026-12-20 (batch 14, 15 sites)
 Palettes rotated by 13, fonts by 3, layouts split/center/rev. Areas: Boreya/Chiraundi, Nagra Toli, Booty More, Khatanga, Kadru, AC Market, Hindpiri, Lower Bazar, Gandhi Nagar, Namkum, Lower Chutia, Hehal. Gain Tutorials hero re-laid out (badge overlapped headline in split layout) - swapped layout order. Hours unknown -> "Timings shared on call".
+
+## 2026-12-21 (batch 15, 15 sites)
+Palettes rotated by 2, fonts by 7, layouts rev/split/center. Areas: Bahu Bazar, Lalpur, Firayalal, Mandar, Tupudana, Doranda, Albert Ekka Chowk, Pithauriya, Chanakyapuri, Bariatu, Nagra Toli, Kanke Road, Hatma. Hours unknown -> "Timings shared on call".
