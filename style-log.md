@@ -114,3 +114,6 @@ Palettes rotated by 5, fonts by 10, layouts center/rev/split. Areas: Kumhartoli,
 
 ## 2026-12-23 (batch 17, 15 sites)
 Palettes rotated by 8, fonts by 13, layouts split/center/rev. Areas: Bundu, Vikash Nagar, Virat Nagar, Kanke, Kusai Colony Doranda, Ashok Nagar, Argora Chowk, Harmu Road, Kantatoli, Ormanjhi (3), Indrapuri, Kadru. Ormanjhi/Bundu used because central Ranchi is saturated. Hours unknown -> "Timings shared on call".
+
+## 2026-12-23 (batch 18, 15 sites)
+Palettes rotated by 11, fonts by 4, layouts center/split/rev. Areas: Lalpur, Muri, Bundu (4), Hindpiri, Booty More, Central Street, Pahartoli, Khelgaon, Silli (2), Bariatu. Second batch of the day; pushed outward to Bundu/Silli/Muri/Khelgaon because central Ranchi is saturated. Hours unknown -> "Timings shared on call".
