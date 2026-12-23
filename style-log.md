@@ -111,3 +111,6 @@ Palettes rotated by 2, fonts by 7, layouts rev/split/center. Areas: Bahu Bazar, 
 
 ## 2026-12-22 (batch 16, 15 sites)
 Palettes rotated by 5, fonts by 10, layouts center/rev/split. Areas: Kumhartoli, Purulia Road, Indrapuri/Aryapuri, Harmu Road, Lalpur, Bariatu Road/Medical Chowk, Morabadi, Pahartoli, Ratu Road, Vikash Nagar, Ganga Nagar. Mix leans to home-tuition and tent/catering because central Ranchi is heavily covered. Hours unknown -> "Timings shared on call".
+
+## 2026-12-23 (batch 17, 15 sites)
+Palettes rotated by 8, fonts by 13, layouts split/center/rev. Areas: Bundu, Vikash Nagar, Virat Nagar, Kanke, Kusai Colony Doranda, Ashok Nagar, Argora Chowk, Harmu Road, Kantatoli, Ormanjhi (3), Indrapuri, Kadru. Ormanjhi/Bundu used because central Ranchi is saturated. Hours unknown -> "Timings shared on call".
