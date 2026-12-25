@@ -120,3 +120,6 @@ Palettes rotated by 11, fonts by 4, layouts center/split/rev. Areas: Lalpur, Mur
 
 ## 2026-12-24 (batch 19, 15 sites)
 Palettes rotated by 14, fonts by 7, layouts rev/split/center. Areas: Kadru (2), Sujata Chowk, Doranda, Tatisilwai, Ashok Nagar, Lower Chutia (2), Kanke Road, Namkum (2), Ratu Road, Lower Bazaar, Hindpiri, Krishnapuri. Namkum/Tatisilwai/Kadru belt used because the central pool stays saturated. Hours unknown -> "Timings shared on call".
+
+## 2026-12-25 (batch 20, 15 sites)
+Palettes rotated by 2, fonts by 10, layouts split/rev/center. Areas: Kishore Ganj (2), Harmu Road, Morabadi (2), Lalpur (2), Hazaribagh Road, Argora Chowk, Harmu, Kanke (3), Hatma, Kathalkocha. Two skin clinics included in the clinic slots. Hours unknown -> "Timings shared on call".
