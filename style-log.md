@@ -123,3 +123,6 @@ Palettes rotated by 14, fonts by 7, layouts rev/split/center. Areas: Kadru (2), 
 
 ## 2026-12-25 (batch 20, 15 sites)
 Palettes rotated by 2, fonts by 10, layouts split/rev/center. Areas: Kishore Ganj (2), Harmu Road, Morabadi (2), Lalpur (2), Hazaribagh Road, Argora Chowk, Harmu, Kanke (3), Hatma, Kathalkocha. Two skin clinics included in the clinic slots. Hours unknown -> "Timings shared on call".
+
+## 2026-12-26 (batch 21, 15 sites)
+Palettes rotated by 5, fonts by 13, layouts center/rev/split. Areas: HEC Colony (3), Dhurwa (2), Hatia (3), Hinoo (2), Piska More, Pundag, Kathalkocha, Ahirtoli, Kanke Road. Sudarshan Dental's split layout overlapped the review badge on the headline, so its layout was overridden to center and re-shot. Hours unknown -> "Timings shared on call".
